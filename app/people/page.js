@@ -36,7 +36,7 @@ function PeopleComponent() {
         <section className='basis-1/3'>
           <Image src={content.profile_picture} alt='Abhishek sh' className='w-full py-5' />
           <p className='text-red-800 font-bold text-lg py-2'>Abhishek Shrivastava, PhD</p>
-          <p className='px-4'>Assistant Professor, Arizona State University (2019 - current)</p>
+          <p className='px-4'>Associate Professor, Arizona State University (2019 - current)</p>
           <p className='px-4 mb-2'>Postdoctoral Fellow, Harvard University (2013 - 2019)</p>
           <Link
             href='https://drive.google.com/file/d/1QsZp7pipkZkVfhAIc45c4M69Hs40au90/view?usp=sharing'

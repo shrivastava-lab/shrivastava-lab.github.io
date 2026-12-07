@@ -14,47 +14,41 @@ const content = {
         photo: require('../../public/images/Jitendra Gosai.png')
       },
       {
-        name: 'Em Henderson (PhD student)',
+        name: 'Em Henderson (PhD Candidate)',
         about:
           'The wide array of microbial communities and the level of complexity to which such small organisms can achieve has always been a fascinating topic to me. During my undergraduate research career at Illinois State University, I focused on the metabolism taking place within Staphylococcal species. I have now transitioned into studying bacterial secretion system machinery, specifically the type  9 secretion system, that certain species utilize in order to carry out functions, like gliding motility. In my free time I enjoy doing puzzles, golfing, and enjoying the Arizona sun!',
         photo: require('../../public/images/Em Henderson.png')
       },
       {
-        name: 'Sofia Rocha (PhD student)',
+        name: 'Sofia Rocha (PhD Candidate)',
         about:
           'I am a 4th year PhD student in Microbiology. For my undergraduate, I studied at ASU with a major in Microbiology with a minor in Spanish. I joined the Shrivastava lab as an undergraduate researcher focusing on the role of motility within the human oral microbiome. My current research focuses on the Type 9 Secretion System and the human microbiome and how they influence each other. I am fascinated by the unseen world and love to look at the world at the microscopic level. My hobbies include hiking and traveling with my dogs and family.',
         photo: require('../../public/images/Sofia Rocha.png')
       },
       {
-        name: 'Pavani Dadi (PhD student)',
+        name: 'Pavani Dadi (PhD Candidate)',
         about:
           "I am a fourth-year Ph.D. student in Dr. Shrivastava's and Dr. Shah's labs, researching gut microbial enzymes and their metabolites influence on human physiology. Currently, we're focused on in-vitro characterization of enzymes from gut Bacteroides. In the future, I plan to explore the genetic manipulation of Bacteroides to study their potential links to neurodegenerative diseases. Outside of research, I enjoy cooking, painting, and drawing.",
         photo: require('../../public/images/Pavani Dadi.png')
       },
       {
-        name: 'Samyabrata Sen (PhD student)',
+        name: 'Samyabrata Sen (PhD Candidate)',
         about:
-          'I am a 3rd year PhD student studying how the Type IX Secretion System (T9SS) powers both the gliding motility of Flavobacterium johnsoniae and shapes the microbiome’s response to diet. By linking microbial movement to community dynamics, my work aims to reveal how microscopic mechanisms influence health. Outside of research, I enjoy writing, soccer, playing FIFA on Xbox, and photographing the skies of Tempe.',
+          'I am a 4th year PhD student studying how the Type IX Secretion System (T9SS) powers both the gliding motility of Flavobacterium johnsoniae and shapes the microbiome’s response to diet. By linking microbial movement to community dynamics, my work aims to reveal how microscopic mechanisms influence health. Outside of research, I enjoy writing, soccer, playing FIFA on Xbox, and photographing the skies of Tempe.',
         photo: require('../../public/images/Samyabrata Sen.png')
       },
       
       {
-        name: 'Armon Malaekeh (PhD student)',
+        name: 'Armon Malaekeh (PhD Student)',
         about:
-          'I am a 1st-year Biology PhD student in the Shrivastava Lab and have received my B.S. and M.S. in Biology at ASU. I am interested in bacterial motility in relation to microbiome community development. My current research outlook is based on the collective behavior of Flavobacterium Johnsonaiae and their unique zorbing properties. Understanding these dynamics can beneficially impact real-world applications such as microbiome health and agriculture, infection control, and biomaterials. Outside of the lab I enjoy spending time with my cat Bloo, catching a good happy hour, and doing outside activities with friends.',
+          'I am a 2nd-year Biology PhD student in the Shrivastava Lab and have received my B.S. and M.S. in Biology at ASU. I am interested in bacterial motility in relation to microbiome community development. My current research outlook is based on the collective behavior of Flavobacterium Johnsonaiae and their unique zorbing properties. Understanding these dynamics can beneficially impact real-world applications such as microbiome health and agriculture, infection control, and biomaterials. Outside of the lab I enjoy spending time with my cat Bloo, catching a good happy hour, and doing outside activities with friends.',
         photo: require('../../public/images/Armon Malaekeh.png')
-      },
-      {
-        name: 'Nishoni Huber (PhD student)',
-        about:
-          'Microbes may be small, but their impact on our lives is anything but! I’m a first-year Microbiology PhD student, currently rotating in Dr. Shrivastava’s lab. My research interests center on how microbial communities shape health and disease, and the surprising strategies they use to influence their environments. Outside the lab, you’ll usually find me hiking, swimming, traveling, or catching live music.',
-        photo: require('../../public/images/Nishoni Huber.png')
       },
       
       {
-        name: 'Saniya Bhatnagar (Master\'s student)',
+        name: 'Saniya Bhatnagar (PhD Student)',
         about:
-          'I am currently pursuing my Bachelors of Science degree in Computer Science with a concentration in Software Engineering. I’ve always been interested in biology, especially microbiology and am especially interested in the intersection of computer science and biology with a focus on computational biology. Moving forward, I would like to pursue an education and career in bioinformatics and pursue research that combines computation and microbiology and genetics. In my free time, I enjoy listening to music, crocheting, and spending time with friends and family.',
+          'I am a First year Evolutionary Biology PhD student in the Shrivastava Lab. I earned my B.S. in Computer Science from ASU in May 2026. I have always been drawn to biology, especially microbiology, and my research brings computation and microbiology together. I study bacterial gliding motility in Flavobacterium johnsoniae using stochastic and computational modeling, and I\'m especially interested in how AI and machine learning can help us understand microbial behavior. Going forward, I hope to build a career in computational biology and bioinformatics, doing research that brings together computation, microbiology and genetics. Outside the lab, I enjoy listening to music, crocheting, and spending time with friends and family.',
         photo: require('../../public/images/Saniya Bhatnagar.png')
       },
       {
@@ -131,7 +125,13 @@ const content = {
         name: 'Claudia Brouwer',
         about: '',
         photo: require('../../public/images/Claudia Brouwer.png')
-      }
+      },
+      {
+        name: 'Nishoni Huber (PhD student)',
+        about:
+          '',
+        photo: require('../../public/images/Nishoni Huber.png')
+      },
       
     ]
   }
