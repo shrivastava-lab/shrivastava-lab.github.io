@@ -1,9 +1,9 @@
-import { Inter } from 'next/font/google'
+import { Libre_Franklin } from 'next/font/google'
 import './globals.css'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 
-const inter = Inter({ subsets: ['latin'] })
+const franklin = Libre_Franklin({ subsets: ['latin'], variable: '--font-franklin', display: 'swap' })
 
 export const metadata = {
   title: 'Shrivastava Lab',
@@ -13,8 +13,8 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang='en'>
-      <body id="outer-container" className={inter.className}>
+    <html lang='en' className={franklin.variable}>
+      <body id="outer-container" className={franklin.className}>
         <Navbar/>
         <main className='mt-16'>{children}</main>
         <Footer />

@@ -1,135 +1,181 @@
 [
   {
-    "year": "2025",
-    "publications": [
-      {
-        "index": 21,
-        "journal": "TN Huynh, S Setayeshgar, A Shrivastava, J Engel. Forging new paths in bacterial motility and sensory transduction: highlights from BLAST XVIII. FEMS Microbiology Reviews. 2025. fuaf042."
-      },
-      {
-        "index": 20,
-        "journal": "AM Migueles-Lozano, M Asp, ST Rocha, J Li, G Fanouraki, AD Sun, L Zhang, JR Waldbauer, J Hong, A Shrivastava, J Yan, S Mukherjee. Regulatory plasticity and metabolic trade-offs drive adaptive evolution of alternative flagellar configurations in Pseudomonas aeruginosa. bioRxiv, 2025.07.29.667523"
-      },
-      {
-        "index": 19,
-        "journal": "A Trivedi, JA Miratsky, EC Henderson, A Singharoy, A Shrivastava. A molecular conveyor belt-associated protein controls the rotational direction of the bacterial type 9 secretion system. mBio, e01125-25"
-      },
-      {
-        "index": 18,
-        "journal": "S Sen, I Vairagare, J Gosai, A Shrivastava. RABiTPy: an open-source Python software for rapid, AI-powered bacterial tracking and analysis. BMC Bioinformatics, 127"
-      },
-
-      {
-        "index": 17,
-        "journal": "P Dadi, CW Pauling, A Shrivastava, DD Shah. Synthesis of versatile neuromodulatory molecules by a gut microbial glutamate decarboxylase. iScience, 28(4)"
-      },
-      {
-        "index": 16,
-        "journal": "ST Rocha, DD Shah, Q Zhu, A Shrivastava. The prevalence of motility-related genes within the human oral microbiota. Microbiology Spectrum, e01264-24"
-      }, 
-      {
-        "index": 15,
-        "journal": "AM Zdimal, G Di Dio, W Liu, T Aftab, T Collins, R Colin, A Shrivastava. Swarming bacteria exhibit developmental phase transitions to establish scattered colonies in new regions. The ISME Journal, wrae263"
-      }
-    ]
-  },
-  
-  {
-    "year": "2024",
-    "publications": [
-    
-      {
-        "index": 14,
-        "journal": "ST Rocha, DD Shah, A Shrivastava. Ecological, beneficial, and pathogenic functions of the Type 9 Secretion System. Microbial Biotechnology, e14516"
-      }
-    ]
+    "year": 2026,
+    "title": "A Sensory Pathway that Controls Bacterial Zorbing",
+    "authors": "J Gosai, A Arasteh, EC Henderson, Z Yang, R Bhola, N Zeytuni, S Choubey, A Shrivastava",
+    "journal": "bioRxiv",
+    "pages": "2026.07.01.735801",
+    "note": "Preprint"
   },
   {
-    "year": "2023",
-    "publications": [
-    
-      {
-        "index": 13,
-        "journal": "NK Ratheesh, AM Zdimal, CA Calderon, A Shrivastava. Bacterial swarm-mediated phage transportation disrupts a biofilm inherently protected from phage penetration. Microbiology Spectrum, e00937-23"
-      }
-    ]
+    "year": 2026,
+    "title": "Distinct motors, shared mechanics: unifying principles of microbial gliding",
+    "authors": "S Sen, EC Henderson, F Garcia-Pichel, M Kaplan, A Shrivastava",
+    "journal": "Journal of Bacteriology",
+    "pages": "e00050-26",
+    "note": "Literature review "
   },
   {
-    "year": "2022",
-    "publications": [
-      {
-        "index": 12,
-        "journal": "Trivedi A., Gosai J., Nakane D., Shrivastava A. Design principles of the rotary type 9 secretion system. Frontiers in Microbiology. DOI: 10.3389/fmicb.2022.845563"
-      }
-    ]
+    "year": 2026,
+    "title": "The FleQ-FleN circuit balances flagellar number against fitness in Pseudomonas aeruginosa",
+    "authors": "AM Migueles-Lozano, M Asp, ST Rocha, J Li, G Fanouraki, AD Sun, L Zhang, JR Waldbauer, J Hong, A Shrivastava, J Yan, S Mukherjee",
+    "journal": "Mbio",
+    "pages": "e00360-26"
   },
   {
-    "year": "2020",
-    "publications": [
-      {
-        "index": 11,
-        "journal": "Shrivastava A. and Berg H. C. A molecular rack and pinion actuates a cell-surface adhesin and enables bacterial gliding motility. Science Advances, 2020, 6 (10) eaay6616."
-      }
-    ]
+    "year": 2025,
+    "title": "Forging new paths in bacterial motility and sensory transduction: highlights from BLAST XVIII",
+    "authors": "TN Huynh, S Setayeshgar, A Shrivastava, J Engel",
+    "journal": "FEMS Microbiology Reviews",
+    "pages": "fuaf042"
   },
   {
-    "year": "2018-2019",
-    "publications": [
-      {
-        "index": 10,
-        "journal": "Shrivastava A**., Patel V., Tang Y., Yost S.C., Dewhirst F.E., and Berg H.C**. Cargo transport shapes the spatial organization of a microbial community. Proc Natl Acad Sci, 2018. August 115(34) 8633-8638. Featured by NIH-NIDCR News & Harvard MCB News. ** Corresponding Authors."
-      },
-      {
-        "index": 9,
-        "journal": "Johnston J.J.*, Shrivastava A.*, and McBride M.J. Untangling Flavobacterium johnsoniae gliding motility and protein secretion.   Journal of Bacteriology. 2018 January 200, no.2 e00362-17.    * Equal Contribution."
-      }
-    ]
+    "year": 2025,
+    "title": "A molecular conveyor belt-associated protein controls the rotational direction of the bacterial type 9 secretion system",
+    "authors": "A Trivedi, JA Miratsky, EC Henderson, A Singharoy, A Shrivastava",
+    "journal": "mBio",
+    "pages": "e01125-25"
   },
   {
-    "year": "2016-2017",
-    "publications": [
-      {
-        "index": 8,
-        "journal": "Shrivastava A.**, Roland T., Berg H. C.** The screw-like movement of a gliding bacterium is powered by spiral motion of a cell-surface adhesin.   Biophysical Journal. 2016 September, 111(5): 1008-13.  Featured on the Cover of Biophysical Journal. Featured by: Microbial Sciences Initiative (MSI) News. ** Corresponding Authors."
-      },
-      {
-        "index": 7,
-        "journal": "Lele P. P., Roland T., Shrivastava A., Chen Y and Berg H. C. The flagellar motor of Caulobacter crescentusgenerates more torque when a cell swims backwards.   Nature Physics. 2016 February; 12(2): 175-178."
-      }
-    ]
+    "year": 2025,
+    "title": "RABiTPy: an open-source Python software for rapid, AI-powered bacterial tracking and analysis",
+    "authors": "S Sen, I Vairagare, J Gosai, A Shrivastava",
+    "journal": "BMC Bioinformatics",
+    "pages": "127"
   },
   {
-    "year": "2014-2015",
-    "publications": [
-      {
-        "index": 6,
-        "journal": "Shrivastava A., and Berg H. C. Towards a model for Flavobacterium gliding.  Current Opinions in Microbiology. 2015 October, 28: 93-97."
-      },
-      {
-        "index": 5,
-        "journal": "Lele P. P., Shrivastava A., Roland T and Berg H. C. Response thresholds in bacterial chemotaxis. Science Advances. 2015 October; 1(9) e1500299."
-      },
-      {
-        "index": 4,
-        "journal": "Shrivastava A., Lele P. P. and Berg H. C. A rotary motor drives Flavobacterium gliding.  Current Biology, 2015 February; 25(3): 338-341. Featured by: Harvard Gazette."
-      }
-    ]
+    "year": 2025,
+    "title": "Synthesis of versatile neuromodulatory molecules by a gut microbial glutamate decarboxylase",
+    "authors": "P Dadi, CW Pauling, A Shrivastava, DD Shah",
+    "journal": "iScience",
+    "volume": "28"
   },
   {
-    "year": "2010-2013",
-    "publications": [
-      {
-        "index": 3,
-        "journal": "Shrivastava A., Johnston J. J., van Baaren J. M. and McBride M. J. Flavobacterium johnsoniae GldK, GldL, GldM, and SprA are required for secretion of the cell-surface gliding motility adhesins SprB and RemA.  Journal of Bacteriology, 2013 July; 195(14): 3201-3212"
-      },
-      {
-        "index": 2,
-        "journal": "Shrivastava A., Rhodes R. G., Nakane D, Pochiraju S and McBride M. J. Flavobacterium johnsoniae RemA is a mobile cell surface lectin involved in gliding. Journal of Bacteriology, 2012 Jul; 194(14):3678-88."
-      },
-      {
-        "index": 1,
-        "journal": "Rhodes R.G., Samarasan M.N., Shrivastava A., van Barren J. M., Pochiraju S, Bolampalli S and McBride M. J. Flavobacterium johnsoniae gldN and gldO are partially redundant genes required for gliding motility and surface localization of SprB. Journal of Bacteriology, 2010 Mar; 192(5):1201-11"
-      }
-    ]
+    "year": 2025,
+    "title": "The prevalence of motility-related genes within the human oral microbiota",
+    "authors": "ST Rocha, DD Shah, Q Zhu, A Shrivastava",
+    "journal": "Microbiology Spectrum",
+    "pages": "e01264-24"
+  },
+  {
+    "year": 2025,
+    "title": "Swarming bacteria exhibit developmental phase transitions to establish scattered colonies in new regions",
+    "authors": "AM Zdimal, G Di Dio, W Liu, T Aftab, T Collins, R Colin, A Shrivastava",
+    "journal": "The ISME Journal",
+    "pages": "wrae263"
+  },
+  {
+    "year": 2024,
+    "title": "Ecological, beneficial, and pathogenic functions of the Type 9 Secretion System",
+    "authors": "ST Rocha, DD Shah, A Shrivastava",
+    "journal": "Microbial Biotechnology",
+    "pages": "e14516"
+  },
+  {
+    "year": 2023,
+    "title": "Bacterial swarm-mediated phage transportation disrupts a biofilm inherently protected from phage penetration",
+    "authors": "NK Ratheesh, AM Zdimal, CA Calderon, A Shrivastava",
+    "journal": "Microbiology Spectrum",
+    "pages": "e00937-23"
+  },
+  {
+    "year": 2022,
+    "title": "Design principles of the rotary type 9 secretion system",
+    "authors": "A Trivedi, J Gosai, D Nakane, A Shrivastava",
+    "journal": "Frontiers in Microbiology",
+    "volume": "13",
+    "pages": "845563"
+  },
+  {
+    "year": 2020,
+    "title": "A molecular rack and pinion actuates a cell-surface adhesin and enables bacterial gliding motility",
+    "authors": "A Shrivastava, HC Berg",
+    "journal": "Science Advances",
+    "volume": "6",
+    "pages": "eaay6616"
+  },
+  {
+    "year": 2018,
+    "title": "Cargo transport shapes the spatial organization of a microbial community",
+    "authors": "A Shrivastava**, V Patel, Y Tang, SC Yost, FE Dewhirst, HC Berg**",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "volume": "115",
+    "pages": "8633-8638",
+    "note": "Featured by NIH-NIDCR News and Harvard MCB News. ** Corresponding authors."
+  },
+  {
+    "year": 2018,
+    "title": "Untangling Flavobacterium johnsoniae gliding motility and protein secretion",
+    "authors": "JJ Johnston*, A Shrivastava*, MJ McBride",
+    "journal": "Journal of Bacteriology",
+    "volume": "200",
+    "pages": "e00362-17",
+    "note": "* Equal contribution."
+  },
+  {
+    "year": 2016,
+    "title": "The screw-like movement of a gliding bacterium is powered by spiral motion of a cell-surface adhesin",
+    "authors": "A Shrivastava**, T Roland, HC Berg**",
+    "journal": "Biophysical Journal",
+    "volume": "111",
+    "pages": "1008-1013",
+    "note": "Featured on the cover of Biophysical Journal and by Microbial Sciences Initiative News. ** Corresponding authors."
+  },
+  {
+    "year": 2016,
+    "title": "The flagellar motor of Caulobacter crescentus generates more torque when a cell swims backwards",
+    "authors": "PP Lele, T Roland, A Shrivastava, Y Chen, HC Berg",
+    "journal": "Nature Physics",
+    "volume": "12",
+    "pages": "175-178"
+  },
+  {
+    "year": 2015,
+    "title": "Towards a model for Flavobacterium gliding",
+    "authors": "A Shrivastava, HC Berg",
+    "journal": "Current Opinion in Microbiology",
+    "volume": "28",
+    "pages": "93-97"
+  },
+  {
+    "year": 2015,
+    "title": "Response thresholds in bacterial chemotaxis",
+    "authors": "PP Lele, A Shrivastava, T Roland, HC Berg",
+    "journal": "Science Advances",
+    "volume": "1",
+    "pages": "e1500299"
+  },
+  {
+    "year": 2015,
+    "title": "A rotary motor drives Flavobacterium gliding",
+    "authors": "A Shrivastava, PP Lele, HC Berg",
+    "journal": "Current Biology",
+    "volume": "25",
+    "pages": "338-341",
+    "note": "Featured by the Harvard Gazette."
+  },
+  {
+    "year": 2013,
+    "title": "Flavobacterium johnsoniae GldK, GldL, GldM, and SprA are required for secretion of the cell-surface gliding motility adhesins SprB and RemA",
+    "authors": "A Shrivastava, JJ Johnston, JM van Baaren, MJ McBride",
+    "journal": "Journal of Bacteriology",
+    "volume": "195",
+    "pages": "3201-3212"
+  },
+  {
+    "year": 2012,
+    "title": "Flavobacterium johnsoniae RemA is a mobile cell surface lectin involved in gliding",
+    "authors": "A Shrivastava, RG Rhodes, D Nakane, S Pochiraju, MJ McBride",
+    "journal": "Journal of Bacteriology",
+    "volume": "194",
+    "pages": "3678-3688"
+  },
+  {
+    "year": 2010,
+    "title": "Flavobacterium johnsoniae gldN and gldO are partially redundant genes required for gliding motility and surface localization of SprB",
+    "authors": "RG Rhodes, MN Samarasan, A Shrivastava, JM van Barren, S Pochiraju, S Bolampalli, MJ McBride",
+    "journal": "Journal of Bacteriology",
+    "volume": "192",
+    "pages": "1201-1211"
   }
 ]

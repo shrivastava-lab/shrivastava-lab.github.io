@@ -7,8 +7,8 @@ module.exports = {
         'custom-red': '#980000'
       },
       fontFamily: {
-        // 'serif': ['Lora', 'serif']
-        serif: ["'Roboto Serif'", 'serif']
+        sans: ['var(--font-franklin)', 'Arial', 'sans-serif'],
+        serif: ['var(--font-franklin)', 'Arial', 'sans-serif']
       },
       backgroundImage: {
         'research-hero': "url('/images/Spatial Organization of the Microbiome.jpeg')",
